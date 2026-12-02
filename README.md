@@ -30,6 +30,7 @@ The kit sets itself up through a short `/onboard` conversation. Then it grows in
 | [`/go-deeper`](.claude/skills/go-deeper/SKILL.md) | Rewrites a task into the version a top professional would do: their raw material, their methods, and an outside check that the result is right | Your AI gives you the obvious answer and you want the expert one | None |
 | [`/writing-with-intent`](.claude/skills/writing-with-intent/SKILL.md) | Interviews you about who you write for, what they get, what you believe, and what you'd never publish or write. Saves it as your writing intent, so AI drafts are written for someone, not just about something | Your AI drafts are fluent but could be anyone's, and you write under your own name | None |
 | [`/product-proposal`](.claude/skills/product-proposal/SKILL.md) | Interviews you about a product proposal, writes it in under 500 words, and gives you the three edits that would help it most | You need colleagues to decide on or give input to a product idea | None |
+| [`/status-update`](.claude/skills/status-update/SKILL.md) | Writes a short update for one reader: what changed, why it matters to them, what you need. Reads your notes, asks what matters now, then checks the draft as the reader | You need to tell your manager or a stakeholder where something stands, and whether they need to step in | None. Reads your notes and tickets if connected |
 
 You start a skill by typing its name, e.g. `/decision-review`.
 
