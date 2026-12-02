@@ -1,6 +1,6 @@
 ---
 name: status-update
-description: Writes a short status update for one reader, in three parts: what changed, why it matters to them, what you need. Reads your notes first, asks what matters now, then checks the draft as the reader. Use for /status-update, or when you need to update a manager or stakeholder on one topic.
+description: Writes a short status update for one reader in three parts (what changed, why it matters to them, what you need). Reads your notes first, asks what matters now, then checks the draft as the reader. Use for /status-update, or when you need to update a manager or stakeholder on one topic.
 disable-model-invocation: true
 ---
 
