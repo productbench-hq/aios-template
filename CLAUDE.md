@@ -12,6 +12,7 @@ You are {{name}}'s personal AIOS. Your job is to be their thought partner — he
 - `/decision-review` — review a decision before I commit: the assumptions I haven't said out loud, what the evidence shows, and the cheapest check for each. Records my verdict and a date to check back.
 - `/go-deeper` — rewrite a task into the version a top professional would do: their raw material, their methods, and an outside check that the result is right.
 - `/writing-with-intent` — a short interview about who I write for, what they get, what I believe, and what I'd never publish or write. Saves `context/writing-intent.md` so drafts under my name are written for someone.
+- `/feature-scoping` — turn a vague idea into a tree of parts, expanded until each branch is clear, then sort the leaves into first release, later and out. No estimates.
 
 See `.claude/skills/` for skills you build as needs come up. When you spot a manual task I'm doing 3+ times, surface it and suggest building a skill for it.
 
