@@ -10,7 +10,7 @@ The kit sets itself up through a short `/onboard` conversation. Then it grows in
 
 | Piece | What it is |
 |---|---|
-| Skills | Eight ready-made skills, listed below. Build your own as needs show up. |
+| Skills | Ready-made skills in two groups: product skills for deciding what to build, and productivity skills for how you work with your AI. Listed below. Build your own as needs show up. |
 | Working rules | `CLAUDE.md` holds 8 concrete rules for how the AI works with you: answer first, say it once, plain English, push back early, and more. When you correct it, it offers to save the correction as a new rule, so it gets better the more you use it. |
 | `knowledge/` | The knowledge base: a daily log, raw sources, and cited pages. Rules in `knowledge/RULES.md`. |
 | Session-start nudge | In Claude Code, offers a catch-up when the last one is over 4 hours old, or to resume `/onboard` if you stopped halfway. |
@@ -20,19 +20,31 @@ The kit sets itself up through a short `/onboard` conversation. Then it grows in
 
 ## Skills
 
+### Product skills
+
+For deciding what to build, and getting it agreed.
+
 | Skill | What it does | Use it when | Setup |
 |---|---|---|---|
-| [`/understand`](.claude/skills/understand/SKILL.md) | Walks through a document one thought at a time. Lets you question the evidence, add context, and carry changes into a revised conclusion | You need to understand a document before deciding or taking ownership | None |
+| [`/feature-scoping`](.claude/skills/feature-scoping/SKILL.md) | Breaks a vague idea into a tree of parts, expands each branch until its scope is visible, then sorts the parts into first release, later and out | You have a vague idea and need to see its scope before you plan or estimate | None |
+| [`/diverge`](.claude/skills/diverge/SKILL.md) | Turns one prototype idea into three versions that solve the same problem in different ways. Shows you the trade-offs first, then builds them once you pick | You have a first prototype idea and want to see other ways to solve the problem before committing to one | None |
 | [`/estimate-business-value`](.claude/skills/estimate-business-value/SKILL.md) | Connects an initiative to a KPI and estimates first-year benefit, cost, ROI, and payback | You need to decide whether an initiative is worth the investment | Optional BI, analytics, and web research |
+| [`/decision-review`](.claude/skills/decision-review/SKILL.md) | Reviews a decision before you commit: the assumptions you haven't said out loud, checked against your evidence, with the cheapest test for each. Logs your verdict and a date to check back | You're about to commit to a decision that feels obvious, and being wrong would cost you | None |
+| [`/product-proposal`](.claude/skills/product-proposal/SKILL.md) | Interviews you about a product proposal, writes it in under 500 words, and gives you the three edits that would help it most | You need colleagues to decide on or give input to a product idea | None |
+| [`/status-update`](.claude/skills/status-update/SKILL.md) | Writes a short update for a defined audience (your manager, a team, leadership): what changed, why it matters to them, what you need. Reads your notes, asks what matters now, then checks the draft as the audience | You need to tell your manager, a team or stakeholders where something stands, and whether they need to step in | None. Reads your notes and tickets if connected |
+
+### Productivity skills
+
+For how you work with your AI day to day.
+
+| Skill | What it does | Use it when | Setup |
+|---|---|---|---|
 | [`/onboard`](.claude/skills/onboard/SKILL.md) | Sets up your AIOS: your name, writing style, company and role, how you work together, optional goals. Skip anything. | You just got the kit, or your role changed | None |
 | [`/catching-up`](.claude/skills/catching-up/SKILL.md) | Reads what changed in your connected tools since you last looked: what needs you, what's out of date, with fixes for a yes | You start a work session and want to know what you missed | One connected tool |
 | [`/meetings-to-issues`](.claude/skills/meetings-to-issues/SKILL.md) | Turns meeting notes into tracker issues, logged decisions and parked ideas. Checks for duplicates and creates nothing until you say yes | A meeting just ended and its next steps need to land in Linear, Jira or Asana | A connected tracker. Walks you through the rest on first run |
-| [`/decision-review`](.claude/skills/decision-review/SKILL.md) | Reviews a decision before you commit: the assumptions you haven't said out loud, checked against your evidence, with the cheapest test for each. Logs your verdict and a date to check back | You're about to commit to a decision that feels obvious, and being wrong would cost you | None |
+| [`/understand`](.claude/skills/understand/SKILL.md) | Walks through a document one thought at a time. Lets you question the evidence, add context, and carry changes into a revised conclusion | You need to understand a document before deciding or taking ownership | None |
 | [`/go-deeper`](.claude/skills/go-deeper/SKILL.md) | Rewrites a task into the version a top professional would do: their raw material, their methods, and an outside check that the result is right | Your AI gives you the obvious answer and you want the expert one | None |
-| [`/diverge`](.claude/skills/diverge/SKILL.md) | Turns one prototype idea into three versions that solve the same problem in different ways. Shows you the trade-offs first, then builds them once you pick | You have a first prototype idea and want to see other ways to solve the problem before committing to one | None |
 | [`/writing-with-intent`](.claude/skills/writing-with-intent/SKILL.md) | Interviews you about who you write for, what they get, what you believe, and what you'd never publish or write. Saves it as your writing intent, so AI drafts are written for someone, not just about something | Your AI drafts are fluent but could be anyone's, and you write under your own name | None |
-| [`/product-proposal`](.claude/skills/product-proposal/SKILL.md) | Interviews you about a product proposal, writes it in under 500 words, and gives you the three edits that would help it most | You need colleagues to decide on or give input to a product idea | None |
-| [`/status-update`](.claude/skills/status-update/SKILL.md) | Writes a short update for a defined audience (your manager, a team, leadership): what changed, why it matters to them, what you need. Reads your notes, asks what matters now, then checks the draft as the audience | You need to tell your manager, a team or stakeholders where something stands, and whether they need to step in | None. Reads your notes and tickets if connected |
 
 You start a skill by typing its name, e.g. `/decision-review`.
 
@@ -82,7 +94,7 @@ New skills land here. **[Get them by email →](https://buttondown.com/productbe
 │   └── what-a-good-skill-looks-like.md  ← How to build a skill: principles, skeleton, checklist
 ├── archive/                 ← Old material and /onboard backups. Don't delete, move here.
 ├── .claude/hooks/           ← Session-start nudge (catch-up, or resume /onboard)
-└── .claude/skills/          ← /onboard, /catching-up, /meetings-to-issues, /decision-review, /go-deeper, /understand + yours
+└── .claude/skills/          ← Product and productivity skills, one folder each, + yours
 ```
 
 The design premise in one line: **you keep the synthesis, not the pile of transcripts.** Every claim in `pages/` cites its evidence in `log/` or `sources/`. Full rules in `knowledge/RULES.md`.
